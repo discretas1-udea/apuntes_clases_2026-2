@@ -25,6 +25,14 @@ The root `README.md` is the course syllabus/schedule (cronograma) — a table of
 
 Tigarto (the user) is the course's professor; the annotated manuscripts are his own. README prose still calls him "el profesor".
 
+## Course site 2027-1 and the PACHE method (since 2026-12-09)
+
+This bitácora is now a **read-only source** for building the next course site. That work does **not** happen in this repository:
+
+- **Site 2027-1 (public, content only):** `discretas1-udea/discretas1-udea-20271`, local `D:\UdeA\2027-1\repos\discretas1-udea-20271`. It is a copy of the 2026-2 site with its full history, adjusted in commit `0a4b530` (baseurl, tagline, links). Pages is not activated yet. The 2026-2 site stays frozen.
+- **Method, teams, AI relay and records (private):** `ensayos-aaad/pache-cursos`, local `D:\experimento\pache-cursos` (commit `cf0149a`), next to the other PACHE cases (ACO-test, iran-conflict-model, modelo-electoral-colombia). Sessions for the site are opened **from there**, with this repository and the site added with `--add-dir`. Start with `MANUAL-USUARIO.md` and `4a-discretas1/PROMPT-ZERO.md`.
+- Each lesson of modules 3 and 4 is built from a class README of this repository. Lessons are reference material, not a log: professor's errors only go in corrected, with no dates or sessions. Moodle banks (`banco_preguntas/`) are never published.
+
 ## Generating a class README
 
 The authoritative spec for writing `clase-0N/README.md` is **`prompt_maestro_apuntes_clase_v1.6.md`** (root of repo) — always read the latest-numbered `prompt_maestro_apuntes_clase_v*.md` file, since it supersedes older versions kept for history. Key points to internalize before writing or editing a class README:
